@@ -18,4 +18,4 @@ data/raw/
 data/processed/
 
 # Trained models
-models/*.joblib
+models/*.joblib~$*.xlsx
